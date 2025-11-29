@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>YT Jam</title>
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <h2>YouTube JAM</h2>
+  <input id="room" placeholder="Código de sala">
+  <button onclick="join()">Unirse</button>
+  <br><br>
+  <input id="video" placeholder="ID del video">
+  <button onclick="loadVideo()">Cargar Canción</button>
+  <div id="player"></div>
+</body>
+</html>
